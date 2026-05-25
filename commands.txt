@@ -8,3 +8,6 @@ git remote add origin
 git push -u origin master
 git clone "url"
 git pull origin "branch name"
+git checkout
+git branch branchname
+git branch  
