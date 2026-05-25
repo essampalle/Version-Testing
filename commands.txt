@@ -1,0 +1,13 @@
+git init
+git status
+git add .
+git log
+git commit -m "Initial commit"
+git remote -Version
+git remote add origin
+git push -u origin master
+git clone "url"
+git pull origin "branch name"
+git checkout
+git branch branchname
+git branch  
